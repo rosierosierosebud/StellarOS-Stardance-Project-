@@ -17,6 +17,6 @@ Also, for your convenience, music will continue playing if you feel like closing
 You will also see that there is a top bar! If you've accidentally closed the information window (via the star bar at the top of it), you can reopen it by clicking on the logo in the corner. Also, there's the time displayed in the upper right hand corner, too.
 
 
-#I Wanna Try It Now!!!!
+# I Wanna Try It Now!!!!
 Woah there buddy, no need to get so hyped up. But here's a link. :]  https://rosierosierosebud.github.io/StellarOS-Stardance-Project-/
 Have fun!!!
