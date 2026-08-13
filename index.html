@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta-charset="utf-8">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap" rel="stylesheet">
+        <link href = "stylesheet.css" rel = "stylesheet">
+    </head>
+    
+    <body style='background-image:url("hubble_stars.jpg");background-size:cover;height:100vh;color:antiquewhite; text-align:center; font-family:"Jacquard 24", system-ui, serif; font-size:large'>
+        <div class = "window" id = "welcomescreen" style="top:50%;left:50%;transform:translate(-50%, -50%);">
+            <p class = "closebutton" id="welcomeclose">~&#9734~</p>
+            <h1 style="margin:4px;padding:4px"> *&#9734 StellarOS &#9734*</h1>
+            <img style = "width:300px; height:300px;border-radius:12px; margin:auto;" src = "welcome.jpg"/>
+            <p style="background-color: antiquewhite;border:thick double;border-color:#111015;border-radius:14px;margin:10px;padding:4px;color:rgb(58, 56, 66)">Hello! Welcome to <i>StellarOS</i>, a space-themed WebOS. This is a pretty minimal OS, but is fun to mess around in! And, all the photos of space and stars and stuff in this website are from NASA! I hope you enjoy your visit here! :)<p>
+        </div>
+        <div class = "window" id = "SpaceFacts" style="top:50%;left:50%;transform:translate(-50%, -50%);display:none">
+            <p class = "closebutton" id="factsclose">~&#9734~</p>
+            <h1 style="margin:4px;padding:4px">⋆⭒˚.⋆ SpaceFacts ⋆⭒˚.⋆</h1>
+            <div>
+                <div id= "topbarwindow" style="display:flex;flex-direction:row">
+                    <!--This is where the content for the bar goes.-->
+                </div>
+                <div class = "writing" id = "factscontent">
+                    <!--This is where the content for the window goes-->
+                </div>
+            </div>
+        </div>
+        <div class = "window" id = "Musicplayer" style="top:50%;left:50%;transform:translate(-50%, -50%);display:none">
+            <p class = "closebutton" id="musicclose">~&#9734~</p>
+            <h1 style="margin:4px;padding:4px">⋆⭒˚.⋆ Music ⋆⭒˚.⋆</h1>
+            <div>
+                <div id= "topb2" style="display:flex;flex-direction:row">
+                    <!--This is where the content for the bar goes.-->
+                </div>
+                <div class = "writing" id = "musiccontent">
+                    <!--This is where the content for the window goes-->
+                </div>
+            </div>
+        </div>
+        <div id = "top" style="display:flex; border-radius:10px;background-color:rgba(19, 12, 31, 0.25); color:#edadcb; justify-content:space-between; border: thick double; border-color:#edadcb">
+            <p style="margin-left: 12px" id = "welcome_open" class = "interactable">*&#9734 StellarOS &#9734*</p>
+            <p id = "timetext" style="margin-right: 12px; color:#adbced">Calculating...</p>
+        </div>
+        <div id="apps" class = "interactable" style="padding-top:64px; padding-left:16px; width:fit-content;z-index:1;">
+            <div style = "filter: drop-shadow(0 0 9px rgb(11, 9, 16)); text-align:center; padding: 4px">
+                <img src="app_spacefacts.png" style = "height: 70; width:auto;">
+                <div id = "spacefacts">
+                    <p>⋆⭒˚.⋆ SpaceFacts ⋆⭒˚.⋆</p>
+                </div>
+                
+            </div>
+        </div>
+        <div id="apps_mus" class = "interactable" style="padding-top:64px; padding-left:16px; width:fit-content;z-index:1;">
+            <div style = "filter: drop-shadow(0 0 9px rgb(11, 9, 16)); text-align:center; padding: 23px">
+                <img src="app_music.png" style = "height: 70; width:auto;">
+                <div id = "mus">
+                    <p>⋆⭒˚.⋆ Music ⋆⭒˚.⋆</p>
+                </div>
+                
+            </div>
+        </div>
+        <script>
+            setInterval(function(){document.querySelector("#timetext").innerHTML = new Date().toLocaleString();}, 1000);
+        </script>
+        <script src = "script.js"></script>
+    </body>
+</html>
